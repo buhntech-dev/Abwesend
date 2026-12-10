@@ -6,3 +6,11 @@
     }
   ]
 }
+{
+  "tracks": [
+    {
+      "title": "Beispiel: Song ",
+      "src": "Assets/castle-on-the-hill-official-music-video.mp3"
+    }
+  ]
+}
